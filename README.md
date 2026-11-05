@@ -2,7 +2,7 @@
 
 A budgeting web app for small businesses. Log revenue and costs, see where the money goes by category, set a budget, and export your data to CSV.
 
-> **Portfolio project.** Please use fake data only.
+
 
 **Live demo:** [https://13ryanking.github.io/FinanceFlow1/](https://13ryanking.github.io/FinanceFlow1/)
 
