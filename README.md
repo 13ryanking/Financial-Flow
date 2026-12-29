@@ -6,17 +6,6 @@ A budgeting web app for small businesses. Log revenue and costs, see where the m
 
 **Live demo:** [https://13ryanking.github.io/FinanceFlow1/](https://13ryanking.github.io/FinanceFlow1/)
 
-## Screenshots
-
-**Login screen**
-![Log In Screen](Screenshots/image.png)
-
-**Dashboard**
-![Dashboard](Screenshots/image1.png)
-
-**Budget Warning**
-![Budget Warning](Screenshots/image2.png)
-
 ## Features
 
 - Email and password accounts, with password confirmation on signup
